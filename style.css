@@ -1,0 +1,256 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto&display=swap');
+
+* {
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+    margin: 0%;
+}
+
+header {
+    padding: 0rem 6rem;
+}
+
+header h1 {
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3);
+    margin: 10px 0px;
+}
+
+.line {
+    width: 220px;
+    height: 3px;
+    background-color: #df9100;
+    display: block;
+}
+
+.container {
+    background-color: #ffffff;
+    margin-top: 50px;
+    display: flex;
+    padding-bottom: 30px;
+    box-shadow: 2px 2px 6px 1px rgba(0, 0, 0, 0.3);
+}
+
+.left-side {
+    width: 50%;
+    padding: 0px 0px 0px 10px;
+}
+
+.left-side p {
+    margin-left: 44px;
+}
+
+.image-container {
+    padding-top: 50px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.image-container img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    object-position: 50% 30%;
+    border-radius: 50%;
+}
+
+.info-container h2 {
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.info-container h4 {
+    font-size: 20px;
+    margin-top: 0px;
+    text-align: center;
+}
+
+.middle-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.divider {
+    width: 1px;
+    padding: 50px 0px 0px 20px;
+    display: flex;
+    flex-grow: 1;
+}
+
+.divider-line {
+    border-left: 1px solid black;
+}
+
+.arrow-container {
+    align-self: flex-end;
+    margin-top: auto;
+}
+
+.arrow-container button {
+    position: relative;
+    font-size: 30px;
+    font-weight: bolder;
+    background-color: transparent;
+    border: none;
+}
+
+.arrow-container button svg:hover {
+    cursor: pointer;
+}
+
+.arrow-container button:nth-child(2) {
+    margin-left: 20px;
+}
+
+.arrow-container button svg {
+    position: absolute;
+    left: -105%;
+    bottom: -600%;
+}
+
+.right-side {
+    width: 40%;
+}
+
+.right-side img {
+    padding-top: 50px;
+    width: 380px;
+    height: 200px;
+    display: block;
+    margin: 0 auto;
+    object-fit: cover;
+}
+
+.right-side p {
+    font-size: 14px;
+}
+
+main #about-us h2 {
+    margin-top: 50px;
+    text-align: center;
+}
+
+main #about-us>p {
+    text-align: center;
+    padding: 0 100px;
+}
+
+.support-info {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.card {
+    max-width: 250px;
+    padding: 0px 25px 50px;
+    margin-bottom: 20px;
+    background-color: #fffeff;
+    border-radius: 3px;
+    border-top: 3px solid #ec8209;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 1px 1px 5px 0px rgba(0, 0, 0, 0.3);
+}
+
+.card svg {
+    padding-bottom: 10px;
+    border-bottom: 3px solid #ec8209;
+}
+
+#Contact-us {
+    display: flex;
+    padding-bottom: 50px
+}
+
+#Contact-us .left-side,
+#Contact-us .right-side {
+    padding: 0px 50px;
+    width: 50%;
+}
+
+#Contact-us .left-side {
+    padding: 0px 60px;
+}
+
+#Contact-us .left-side .line,
+#Contact-us .right-side .line {
+    width: 170px;
+}
+
+#Contact-us .left-side p {
+    color: rgba(0, 0, 0, 0.5);
+    width: 50%;
+    margin: 20px 0;
+}
+
+#Contact-us .left-side div {
+    margin: 10px 0px;
+}
+
+#Contact-us .right-side form {
+    display: flex;
+    flex-direction: column;
+}
+
+#Contact-us .right-side input,
+#Contact-us .right-side textarea {
+    padding: 5px 10px;
+    border: 1px solid rgb(255, 255, 255, 0.2);
+    border-radius: 2px;
+    outline: transparent;
+    transition: outline ease-in-out 0.3s;
+}
+
+#Contact-us .right-side input {
+    width: 40%;
+    margin: 10px 0px;
+}
+
+#Contact-us .right-side input:nth-child(1) {
+    margin-top: 40px;
+}
+
+#Contact-us .right-side textarea {
+    width: 80%;
+    height: 100px;
+    margin: 10px 0px 20px;
+
+}
+
+#Contact-us .right-side input:focus,
+#Contact-us .right-side textarea:focus {
+    outline: 1px solid #ffa500;
+}
+
+#Contact-us .right-side form button {
+    color: orange;
+    background-color: #565952;
+    border: none;
+    width: 16%;
+    padding: 10px 2px;
+    margin-top: 20px;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+footer {
+    background-color: #565952;
+    padding: 0px;
+    margin: 0%;
+}
+
+footer p {
+    color: #ffffff;
+    text-align: center;
+    margin: 10px 0px 0px;
+    padding: 10px;
+}
+
+footer p span {
+    color: orange;
+}
